@@ -3,6 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#040f22">
+<meta name="description" content="План творческой программы «Тәуелсіздік – тұғырым» — 7–11 декабря 2026 года">
+<meta property="og:title" content="Тәуелсіздік – тұғырым">
+<meta property="og:description" content="План творческой программы 7–11 декабря 2026 года и 35 фактов о Казахстане">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2300afca'/%3E%3Ccircle cx='32' cy='32' r='12' fill='%23f7c10f'/%3E%3C/svg%3E">
 <title>Тәуелсіздік – тұғырым</title>
 <style>
 :root{--sky:#12a8cf;--sky2:#7fd6ec;--navy:#0b3a6b;--navy2:#0a2e55;--gold:#f0b400;--gold2:#c98f00;--cream:#fffaf0;--line:#0b3a6b;--shadow:0 14px 40px rgba(11,58,107,.22)}
@@ -174,6 +179,87 @@ footer{color:var(--muted)}
 #ldr .tr{background:rgba(143,184,230,.2)}
 #ldr .pc{color:var(--muted)}
 .flagimg{box-shadow:0 22px 50px rgba(0,0,0,.7),0 0 40px rgba(18,168,207,.35),0 0 0 2px rgba(255,255,255,.25)}
+
+/* ===== RESPONSIVE / PERFORMANCE ===== */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{-webkit-tap-highlight-color:transparent;padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right);padding-bottom:env(safe-area-inset-bottom)}
+img,svg{max-width:100%}
+.mb{min-height:40px}
+/* big screens */
+@media(min-width:1280px){
+ header,main{max-width:1240px}
+ .fgrid{grid-template-columns:repeat(3,1fr);gap:18px}
+ .row{grid-template-columns:76px 270px 1fr}
+ .e b{font-size:23px}.e span{font-size:16px}
+ .d{font-size:17px}
+}
+@media(min-width:1700px){
+ header,main{max-width:1380px}
+ body{font-size:18px}
+}
+/* tablets */
+@media(max-width:1000px) and (min-width:761px){
+ .row{grid-template-columns:56px 190px 1fr}
+ .row>div{padding:12px 14px}
+ .cls .t{font-size:20px}
+ .fgrid{grid-template-columns:repeat(2,1fr)}
+}
+/* phones */
+@media(max-width:760px){
+ header{padding:12px 14px 4px;justify-content:center}
+ main{padding:6px 14px 24px}
+ nav.top{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%}
+ nav.top a{padding:11px 8px;font-size:14px;line-height:1.2;display:flex;align-items:center;justify-content:center;min-height:48px}
+ .hero{padding:10px 0 4px}
+ .hero .sub{font-size:12px;letter-spacing:1px}
+ .hero h1 b{line-height:1.15;word-break:break-word}
+ .datepill{font-size:16px;padding:9px 18px;gap:8px;margin-top:10px}
+ .datepill svg{width:22px;height:22px}
+ .status{font-size:13px;padding:6px 12px;margin-top:12px}
+ .classes{gap:10px;margin:18px 0 16px}
+ .cls{padding:12px 16px;border-radius:18px;gap:12px}
+ .cls svg{width:44px;height:36px}
+ .cls .t{font-size:18px}
+ .sched{border-radius:16px}
+ .row{grid-template-columns:44px 1fr}
+ .row .n{font-size:20px;grid-row:1/3}
+ .row>div{padding:10px 12px}
+ .row .d{padding-bottom:0;font-size:15px}
+ .row .d small{font-size:13px}
+ .row .e{padding-top:2px;padding-right:12px}
+ .e b{font-size:17px}.e span{font-size:14px}
+ .row.today:after{top:auto;bottom:10px;right:10px;font-size:10px;padding:3px 8px}
+ .mb{padding:8px 16px;font-size:14px}
+ .mc{padding:12px 14px}.mc p{font-size:15px}
+ .org{border-radius:20px;padding:12px 16px;gap:10px;margin-top:18px;font-size:15px}
+ .org svg{width:28px;height:28px}
+ .orn{height:34px;margin-top:18px}
+ .fgrid{grid-template-columns:1fr;gap:10px}
+ .fc{padding:13px 14px;gap:12px;border-radius:16px}
+ .fn{width:38px;height:38px;font-size:16px}
+ .ft b{font-size:16px}.ft span{font-size:14px}
+ /* loader */
+ #ldr{gap:18px}
+ #flag{width:min(300px,82vw)}
+ .wave.top{height:150px}.wave.bot{height:110px}
+ .sunbg{width:300px;height:300px;right:-100px;top:-100px}
+}
+@media(max-width:380px){
+ nav.top{grid-template-columns:1fr}
+ .hero h1 b{font-size:28px}
+ .cls .t{font-size:16px}
+ .row{grid-template-columns:38px 1fr}
+}
+/* touch: no sticky hover */
+@media(hover:none){
+ .cls:hover,.mb:hover,nav.top a:hover,.fc.v:hover{transform:none}
+ .row:not(.head):hover{background:transparent}
+ .row.today:hover,.row.open:hover{background:linear-gradient(90deg,rgba(240,180,0,.22),rgba(13,36,66,0))}
+ .fc.v:hover{background:var(--cream);border-color:var(--bd)}
+}
+@media(max-width:760px){.mb:after{display:none}}
+.orn{display:block;width:100%;overflow:hidden}
+.e .mb .ml{display:inline;color:inherit;font-size:inherit}
 </style>
 </head>
 <body class="ld">
@@ -263,7 +349,7 @@ footer{color:var(--muted)}
 
   </div>
 <div class="page" id="facts"><section class="hero rv"><div class="sub">Знаешь ли ты?</div><h1><b>35 фактов о Казахстане</b></h1><div class="divider"><i></i><svg width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5" fill="#f0b400"/><g stroke="#f0b400" stroke-width="2" stroke-linecap="round"><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></g></svg><i></i></div></section><div class="fgrid"><div class="fc rv"><div class="fn">1</div><div class="ft"><b>Независимость</b><span>Казахстан провозгласил независимость 16 декабря 1991 года — это главный государственный праздник страны.</span></div></div><div class="fc rv"><div class="fn">2</div><div class="ft"><b>Девятое место в мире</b><span>По площади — около 2,7 млн км² — Казахстан занимает 9-е место среди стран мира.</span></div></div><div class="fc rv"><div class="fn">3</div><div class="ft"><b>Без выхода к океану</b><span>Это самая большая в мире страна, не имеющая выхода к океану.</span></div></div><div class="fc rv"><div class="fn">4</div><div class="ft"><b>Столица — Астана</b><span>Столица перенесена из Алма-Аты в Акмолу (сегодня Астана) в 1997 году.</span></div></div><div class="fc rv"><div class="fn">5</div><div class="ft"><b>Флаг</b><span>На небесно-голубом полотнище — золотое солнце, степной орёл и национальный орнамент у древка.</span></div></div><div class="fc rv"><div class="fn">6</div><div class="ft"><b>Гимн</b><span>Государственный гимн — «Менің Қазақстаным» («Мой Казахстан»).</span></div></div><div class="fc rv"><div class="fn">7</div><div class="ft"><b>Тенге</b><span>Национальная валюта — тенге — введена в обращение 15 ноября 1993 года.</span></div></div><div class="fc rv"><div class="fn">8</div><div class="ft"><b>Конституция</b><span>Действующая Конституция принята на республиканском референдуме 30 августа 1995 года.</span></div></div><div class="fc rv"><div class="fn">9</div><div class="ft"><b>Языки</b><span>Государственный язык — казахский, русский язык используется наравне с ним в государственных организациях.</span></div></div><div class="fc rv"><div class="fn">10</div><div class="ft"><b>Единая семья</b><span>В Казахстане живут представители более 130 национальностей.</span></div></div><div class="fc rv"><div class="fn">11</div><div class="ft"><b>Население</b><span>В стране живёт более 20 миллионов человек.</span></div></div><div class="fc rv"><div class="fn">12</div><div class="ft"><b>Байтерек</b><span>Монумент «Байтерек» в Астане — «древо жизни» высотой 105 метров.</span></div></div><div class="fc rv"><div class="fn">13</div><div class="ft"><b>Хан Шатыр</b><span>В Астане стоит «Хан Шатыр» — один из самых больших в мире шатров, высотой около 150 метров.</span></div></div><div class="fc rv"><div class="fn">14</div><div class="ft"><b>Байконур</b><span>Байконур — первый и крупнейший космодром мира: отсюда в 1961 году стартовал Юрий Гагарин.</span></div></div><div class="fc rv"><div class="fn">15</div><div class="ft"><b>Отказ от полигона</b><span>Семипалатинский ядерный полигон был закрыт в 1991 году, а Казахстан добровольно отказался от ядерного оружия.</span></div></div><div class="fc rv"><div class="fn">16</div><div class="ft"><b>Уран</b><span>Казахстан — крупнейший в мире производитель урана.</span></div></div><div class="fc rv"><div class="fn">17</div><div class="ft"><b>Хан-Тенгри</b><span>Один из самых высоких пиков страны — Хан-Тенгри, его высота около 7000 метров.</span></div></div><div class="fc rv"><div class="fn">18</div><div class="ft"><b>Озеро Балхаш</b><span>В озере Балхаш вода наполовину пресная, а наполовину солёная — такое озеро редкость.</span></div></div><div class="fc rv"><div class="fn">19</div><div class="ft"><b>Шарынский каньон</b><span>Шарынский каньон называют «младшим братом» Гранд-Каньона, а его «Долину замков» — одним из чудес природы.</span></div></div><div class="fc rv"><div class="fn">20</div><div class="ft"><b>Бурабай</b><span>Бурабай — «жемчужина Казахстана»: озёра, сосновые леса и скалы.</span></div></div><div class="fc rv"><div class="fn">21</div><div class="ft"><b>Родина яблок</b><span>Дикие предки яблони растут в горах близ Алматы, а сам город связывают со словом «алма» — яблоко.</span></div></div><div class="fc rv"><div class="fn">22</div><div class="ft"><b>Тюльпаны</b><span>Дикие тюльпаны растут в казахстанских степях, и многие сорта берут начало от них.</span></div></div><div class="fc rv"><div class="fn">23</div><div class="ft"><b>Первые наездники</b><span>Древнейшие следы одомашнивания лошади нашли археологи в поселениях ботайской культуры на севере страны.</span></div></div><div class="fc rv"><div class="fn">24</div><div class="ft"><b>Золотой человек</b><span>В 1969 году в Иссыкском кургане нашли «Золотого воина» — одежду саков, расшитую золотыми пластинами.</span></div></div><div class="fc rv"><div class="fn">25</div><div class="ft"><b>Мавзолей Ясави</b><span>Мавзолей Ходжи Ахмеда Ясави в Туркестане включён в список Всемирного наследия ЮНЕСКО (2003).</span></div></div><div class="fc rv"><div class="fn">26</div><div class="ft"><b>Тамгалы</b><span>Петроглифы урочища Тамгалы — тоже объект ЮНЕСКО (2004): тысячи рисунков на скалах.</span></div></div><div class="fc rv"><div class="fn">27</div><div class="ft"><b>Домбра</b><span>Домбра — двухструнный музыкальный инструмент, символ казахской культуры.</span></div></div><div class="fc rv"><div class="fn">28</div><div class="ft"><b>Курмангазы</b><span>Курмангазы Сагырбайулы — великий композитор и кюйши, автор кюев «Сарыарқа» и «Адай».</span></div></div><div class="fc rv"><div class="fn">29</div><div class="ft"><b>Абай</b><span>Абай Кунанбаев (1845–1904) — великий поэт, философ и композитор, автор «Слов назидания».</span></div></div><div class="fc rv"><div class="fn">30</div><div class="ft"><b>Чокан Валиханов</b><span>Чокан Валиханов — учёный, путешественник и просветитель, исследовавший Центральную Азию.</span></div></div><div class="fc rv"><div class="fn">31</div><div class="ft"><b>Наурыз</b><span>Наурыз отмечают 22 марта — это праздник весны, обновления и дружбы.</span></div></div><div class="fc rv"><div class="fn">32</div><div class="ft"><b>Бешбармак</b><span>Национальное блюдо — бешбармак («пять пальцев»), его традиционно едят руками.</span></div></div><div class="fc rv"><div class="fn">33</div><div class="ft"><b>Кумыс</b><span>Кумыс — напиток из кобыльего молока, любимый в степи с древности.</span></div></div><div class="fc rv"><div class="fn">34</div><div class="ft"><b>Киіз үй</b><span>Юрта (киіз үй) — традиционное разборное жилище кочевников, удобное для переездов.</span></div></div><div class="fc rv"><div class="fn">35</div><div class="ft"><b>Национальные игры</b><span>Кокпар, аударыспак, қыз қуу, асық — национальные игры, которые учат силе, ловкости и смекалке.</span></div></div></div></div>
-<svg class="orn rv" id="orn" viewBox="0 0 1100 46" preserveAspectRatio="none"></svg>
+<svg class="orn rv" id="orn" viewBox="0 0 1100 46" preserveAspectRatio="xMidYMid slice"></svg>
 </main>
 
 </div>
@@ -304,9 +390,9 @@ document.querySelectorAll(".rv").forEach(function(r){io.observe(r)});
 /* ---------- soft confetti (gold + sky) ---------- */
 (function(){
  var c=document.getElementById("cf"),x=c.getContext("2d"),W,H,P=[],cols=["#f0b400","#12a8cf","#ffd24a","#7fd6ec"];
- function rs(){W=c.width=innerWidth;H=c.height=innerHeight;P=[];for(var i=0;i<Math.min(36,W/30);i++)P.push({x:Math.random()*W,y:Math.random()*H,r:2+Math.random()*3,v:.25+Math.random()*.6,s:Math.random()*6,c:cols[i%4]})}
+ function rs(){W=c.width=innerWidth;H=c.height=innerHeight;P=[];for(var i=0;i<(W<760?14:Math.min(36,W/30));i++)P.push({x:Math.random()*W,y:Math.random()*H,r:2+Math.random()*3,v:.25+Math.random()*.6,s:Math.random()*6,c:cols[i%4]})}
  rs();addEventListener("resize",rs);
- (function f(){x.clearRect(0,0,W,H);P.forEach(function(p){p.y+=p.v;p.s+=.02;p.x+=Math.sin(p.s)*.4;if(p.y>H+10){p.y=-10;p.x=Math.random()*W}x.globalAlpha=.55;x.fillStyle=p.c;x.beginPath();x.arc(p.x,p.y,p.r,0,6.28);x.fill()});requestAnimationFrame(f)})()
+ (function f(){if(document.hidden){requestAnimationFrame(f);return}x.clearRect(0,0,W,H);P.forEach(function(p){p.y+=p.v;p.s+=.02;p.x+=Math.sin(p.s)*.4;if(p.y>H+10){p.y=-10;p.x=Math.random()*W}x.globalAlpha=.55;x.fillStyle=p.c;x.beginPath();x.arc(p.x,p.y,p.r,0,6.28);x.fill()});requestAnimationFrame(f)})()
 })();
 
 /* ---------- loader ---------- */
